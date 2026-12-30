@@ -1,0 +1,16 @@
+{
+    "folders": [
+        { "name": "sbert-replication", "path": "." },
+        { "name": "seminar", "path": ".." }
+    ],
+    "settings": {
+        "terminal.integrated.cwd": "${workspaceFolder:sbert-replication}",
+        "files.exclude": {
+            "sbert-replication": true
+        },
+        "files.watcherExclude": {
+            "**/data/**": true,
+            "**/possible_data/**": true
+        }
+    }
+}

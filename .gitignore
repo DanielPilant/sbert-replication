@@ -1,0 +1,7 @@
+.venv/
+.venv312/
+models/
+__pycache__/
+
+# Sentence embeddings (large, contain the dataset sentences)
+*.npz
